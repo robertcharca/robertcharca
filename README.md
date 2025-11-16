@@ -1,14 +1,14 @@
 # 👋 Hey, I'm Robert Charca!
 
-I'm a Software Developer passionate about designing and building data-driven systems that empower smarter decision-making. With hands-on experience in AWS, Azure, SQL, and Python, I’ve developed solutions that automate workflows, optimize data processes, and support scalable business growth.
+I'm a Junior Data Engineer. Over the past year, I’ve worked at the intersection of software, automation, and data; designing solutions that make data more reliable and processes more efficient in mining and consulting industries. Thanks to these opportunities, I found myself increasingly drawn to the challenges of working with data, a combination that led me to develop a genuine passion for data engineering.
 
-Currently, I’m deepening my expertise in Data Engineering, focusing on cloud architecture, pipeline design, and data integration across distributed systems. My goal is to transition fully into a Data Engineer role, where I can architect efficient data pipelines and collaborate with teams to transform raw data into actionable insights.
+### Focus
 
-### Experience & Focus
+I’m currently deepening my expertise in *Data Quality* and *Data Architecture*, exploring both the theoretical principles and hands-on implementation. I’m also expanding my skills in Apache Spark and Databricks for scalable data processing. Beyond that, I’m interested in workflow orchestration, modern data modeling, and applying software engineering best practices to build reliable, maintainable data systems.
 
-Over the past year, I’ve worked at the intersection of software development, automation, and data engineering, designing solutions that make data more reliable and processes more efficient. I’ve built data pipelines with AWS Glue, Python, and PySpark, automated business workflows using Power Automate, and developed serverless APIs on AWS Lambda to extract and structure unstructured information. These experiences have helped me strengthen my skills in data quality, scalability, and cloud integration, always with the goal of turning raw data into insights that drive better decisions.
+### Community
 
-Currently, I’m developing a multi-tenant QR management platform with Laravel and Vue, diving deeper into architecture concepts and integration. I’m driven by the challenge of connecting software engineering and data, building systems that automate processes and turn raw information into actionable insights.
+Outside of work, I volunteer as a Speaker and Event Coordinator at the [AWS User Group Arequipa](https://pe.linkedin.com/company/awsugarequipa). I’ve delivered talks on AWS services like Lambda, Glue, and RDS, and help organize events that promote cloud best practices and learning within the local developer community at Arequipa, Peru.
 
 ### Certificates
 - [DeepLearning.AI Data Engineering](https://coursera.org/verify/professional-cert/93NB31SRWM9Z): Hands-on expertise in building scalable data pipelines, managing data workflows, and implementing modern data infrastructure using Python, SQL, and AWS, as well as other important tools.
